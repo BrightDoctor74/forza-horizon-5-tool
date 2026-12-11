@@ -1,0 +1,10 @@
+name: sh-rz9xc565c1
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# 79ty-27bb
+# 3x8kjr
